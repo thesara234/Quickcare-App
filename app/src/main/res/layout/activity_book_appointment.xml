@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#EAF4FB">
+
+    <!-- Header -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:background="#5A9BD5">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/quickcare"
+            android:textColor="#FFFFFF"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:layout_centerInParent="true" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/menu_dots"
+            android:textSize="26sp"
+            android:textColor="#FFFFFF"
+            android:layout_alignParentEnd="true"
+            android:layout_marginEnd="16dp"
+            android:layout_centerVertical="true" />
+    </RelativeLayout>
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <!-- Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/book_appointment_title"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#2F4F6F"
+                android:layout_marginBottom="30dp" />
+
+
+            <!-- Name -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/name_label"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/name"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="@string/enter_name"
+                android:inputType="textPersonName"
+                android:autofillHints="name"
+                android:drawableStart="@drawable/ic_user"
+                android:drawablePadding="10dp"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp" />
+
+
+            <!-- Age -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/age_label"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/age"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="@string/enter_age"
+                android:inputType="number"
+                android:autofillHints="age"
+                android:drawableStart="@drawable/ic_calendar"
+                android:drawablePadding="10dp"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp" />
+
+
+            <!-- Phone -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/phone_label"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/phone"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="@string/enter_phone"
+                android:inputType="phone"
+                android:autofillHints="phone"
+                android:drawableStart="@drawable/ic_call"
+                android:drawablePadding="10dp"
+                android:padding="12dp"
+                android:layout_marginBottom="20dp" />
+
+
+            <!-- Email -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/email_label"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/email"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:hint="@string/enter_email"
+                android:inputType="textEmailAddress"
+                android:autofillHints="emailAddress"
+                android:drawableStart="@drawable/ic_email"
+                android:drawablePadding="10dp"
+                android:padding="12dp"
+                android:layout_marginBottom="30dp" />
+
+
+            <!-- Select Doctor Button -->
+            <Button
+                android:id="@+id/selectDoctor"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="@string/select_doctor"
+                android:textColor="#FFFFFF"
+                android:background="#5A9BD5" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
